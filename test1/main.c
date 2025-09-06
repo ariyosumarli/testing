@@ -2,6 +2,7 @@
 
 int main(){
 
-    printf("hello world");
+    printf("ariyosumarli");
+    printf("my fav coding language is phyton");
 
 }
